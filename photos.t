@@ -22,6 +22,11 @@ TITLE(Photographs of Daniel Stenberg)
 <p>
 
 <div class="image">
+<a href="daniel/daniel-wawtech.jpg"><img src="daniel/daniel-wawtech_t.jpg"><br>
+WAWTech (November 2026)</a><br>1387x2611
+</div>
+
+<div class="image">
 <a href="daniel/dressed-up.jpg"><img src="daniel/dressed-up_t.jpg"><br>
 Dressed up (October 2025)</a><br>2668x4000
 </div>
