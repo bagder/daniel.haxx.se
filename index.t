@@ -59,8 +59,10 @@ TITLE(Daniel Stenberg)
 <img class="daniel" src="final-12-400-gray.jpg" width=400 height=400 alt="Daniel Stenberg">
 
 <p> <b>I am</b> the founder and lead developer of <a
-href="https://curl.se/">cURL and libcurl</a>. An internet protocol enthusiast,
-an Open Source person and a developer. <a href="https://europeanopensource.academy/">President of The European Open Source Academy</a>
+href="https://curl.se/">the curl project</a>. An internet protocol enthusiast,
+an Open Source person and a developer. <a
+href="https://europeanopensource.academy/">President of The European Open
+Source Academy</a>
 
 <p><b>I create</b> software. You find information about my various <a
 href="opensource.html">Open Source projects</a> on these web pages and on <a
