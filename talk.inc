@@ -5,7 +5,7 @@ SUBTITLE(Upcoming talks by Daniel)
 #endif
 
 <li> January 29 2027: FOSSapalooza, Brussels, Belgium. Probably something.
-<li> January 30-31 2027: Brussels, Belgium. "All protocols ever implemented in 30y of curl - the whole alphabet soup" in the Network room.
+<li> January 30 2027: Brussels, Belgium. <a href="https://fosdem.org/2027/schedule/event/fosdem-2027-12164-all-protocols-ever-implemented-in-30y-of-curl-the-whole-alphabet-soup/">All protocols ever implemented in 30y of curl - the whole alphabet soup</a> in the Network room.
 <li> January 30-31 2027: Brussels, Belgium. I have proposed a talk on the main track..
 #ifdef FULLPAGE
 <li> February 24-25 2027: Aarhus, Denmark. V2 Security 2027.
