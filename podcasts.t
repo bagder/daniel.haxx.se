@@ -71,6 +71,16 @@ TITLE(Podcast and show appearances)
 <tr><td class="year" colspan="7">2026</td></tr>
 
 <tr>
+<td> 65 </td>
+<td> <a href="https://youtu.be/p5Z9W1vfMI4">Curl's Odyssey through Vuln Noise, Vuln Volume, and Software Quality - Daniel Stenberg - ASW #414</a></td>
+<td> ENGLISH </td>
+<td> VIDEO </td>
+<td> Dec 22 </td>
+<td> Dec 14 </td>
+<td> Curl's Odyssey through Vuln Noise, Vuln Volume, and Software Quality </td>
+</tr>
+
+<tr>
 <td> 64 </td>
 <td> <a href="https://youtu.be/06Qjai8RQKw">Can Open Source Survive the AI Bug Hunt?</a></td>
 <td> ENGLISH </td>
